@@ -12,6 +12,9 @@ Embedded development study projects: Qt desktop applications and STM32G030 firmw
   - `Demo/` — STM32CubeIDE project for STM32G030C8T6 (HAL, GPIO + USART)
   - `G030底板原理图.pdf` — G030 base board schematic
   - `G030核心板原理图.pdf` — G030 core board schematic
+- `docs/`
+  - `ai-vision-control/README.md` — 课程笔记《AI机器视觉智控系统》（Qt + OpenCV + STM32G030，含 134 张截图）
+    - `ai-vision-control/images/` — 文档内的全部截图
 
 ## Build
 
