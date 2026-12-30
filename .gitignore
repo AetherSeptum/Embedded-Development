@@ -1,0 +1,19 @@
+# Qt Creator build directories and user-specific settings
+Qt_project/build-*/
+*.pro.user
+*.pro.user.*
+
+# STM32CubeIDE / Eclipse build output and workspace metadata
+ST_project/.metadata/
+ST_project/Demo/Debug/
+ST_project/Demo/Release/
+*.elf
+*.map
+*.list
+*.o
+*.d
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
